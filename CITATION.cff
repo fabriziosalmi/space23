@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "If you use space23 in research, benchmarks, or production documentation, please cite it as below."
+title: "space23"
+abstract: "Music-driven vertical shoot-'em-up that runs in your browser. Godot 4 + WebAssembly, deployed to GitHub Pages."
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/space23"
+url: "https://github.com/fabriziosalmi/space23"
+license: "MIT"
+version: "0.6.1"
+date-released: "2026-11-24"
+keywords:
+  - "audio-reactive"
+  - "browser-game"
+  - "godot"
+  - "godot-4"
+  - "html5-game"
+  - "shmup"
+  - "shoot-em-up"
+  - "webassembly"
+  - "gdscript"
+  - "audio-dsp"
+  - "music-technology"
+  - "open-source"
