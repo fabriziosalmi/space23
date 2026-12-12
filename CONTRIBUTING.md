@@ -13,3 +13,6 @@ Welcome to SPACE23. If you intend to contribute, you must abide by the **Draconi
 - Keep PRs hyper-focused on a single feature or fix.
 - Ensure the game runs on HTML5 without errors before submitting.
 - Document any Shader modifications extensively.
+
+## Releases
+- Set the version in `version.txt`, then run `node scripts/sync-citation.mjs` before the tag: it moves `CITATION.cff` to that version. CI fails when it was not run.
