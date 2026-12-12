@@ -13,6 +13,7 @@ Welcome to SPACE23. If you intend to contribute, you must abide by the **Draconi
 - Keep PRs hyper-focused on a single feature or fix.
 - Ensure the game runs on HTML5 without errors before submitting.
 - Document any Shader modifications extensively.
+- Adding a wave pattern: give it a case in `WaveDirector._spawn_pattern` before naming it in `waves.json`. `node --test scripts/waves.test.mjs` (run by CI) fails on a type the game does not spawn.
 
 ## Releases
 - Set the version in `version.txt`, then run `node scripts/sync-citation.mjs` before the tag: it moves `CITATION.cff` to that version. CI fails when it was not run.
