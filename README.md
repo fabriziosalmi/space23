@@ -16,22 +16,27 @@ WebAssembly + WebGL 2 build. Desktop and mobile browsers. First load fetches a f
 
 Desktop:
 
-- Move: `WASD` / arrows, or hold left mouse to chase the cursor
-- Fire: `Space` (held = autofire)
-- Dash: `Shift`
-- Smart bomb: `X`
+- Move: `WASD` / arrows, or hold left mouse to chase the cursor (also fires)
+- Fire: `Space` / `Z` / `J` (hold to keep firing)
+- Dash: `Shift` / `C` / `K`, or right mouse button
+- Smart bomb: `X` / `B` / `L`, or middle mouse button
+- Autofire on / off: `F`
 - Pause: `Esc` / `P`
+- Restart: `R` while paused
+- Mute: `M`
+- Title screen: `←` / `→` or `A` / `D` (or click `<` / `>`) choose the sector
 
 Gamepad (USB / Bluetooth, Xbox / PlayStation layout):
 
 - Move: D-pad or left stick
-- Fire: `A` (Xbox) / `✕` (PS) — or `RB` / `R1`
-- Dash: `B` / `○` — or `LB` / `L1`
+- Fire: `A` (Xbox) / `✕` (PS) — or `RB` / `R1`, or right trigger (`RT` / `R2`)
+- Dash: `B` / `○` — or `LB` / `L1`, or left trigger (`LT` / `L2`)
 - Smart bomb: `X` / `□` — or `Y` / `△`
 - Pause: `Start`
+- Title screen: D-pad left / right choose the sector
 - Title screen / Game Over: any button
 
-Mobile: tap-and-drag to move + autofire; on-screen `B` for the bomb.
+Mobile: tap-and-drag to move + autofire; on-screen `BOMB`, `DASH`, `||` (pause) and `SFX` (mute) buttons; `<` / `>` on the title screen choose the sector.
 
 ## Highlights
 
